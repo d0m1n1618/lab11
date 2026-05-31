@@ -1,0 +1,11 @@
+event_time,user_id,category,amount,status
+2026-06-01 00:19:00,u008,home,277.05,pending
+2026-06-01 00:26:00,u015,electronics,343.27,pending
+2026-06-01 00:25:00,u013,clothing,51.74,paid
+2026-06-01 00:22:00,u015,books,468.23,cancelled
+2026-06-01 00:26:00,u004,clothing,474.6,paid
+2026-06-01 00:20:00,u017,home,359.17,paid
+2026-06-01 00:19:00,u013,books,489.25,pending
+2026-06-01 00:18:00,u014,home,254.66,pending
+2026-06-01 00:25:00,u009,electronics,445.78,cancelled
+2026-06-01 00:22:00,u006,clothing,352.83,paid
